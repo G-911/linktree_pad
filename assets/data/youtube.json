@@ -2,16 +2,16 @@
   "channelUrl": "https://www.youtube.com/channel/UCo2-SOFL1tcb0Ib0GaK4iog",
   "series": "Palma Al Día",
   "latest": {
-    "id": "zIkkXfpOlew",
+    "id": "u7C1g5YxTqw",
     "kind": "episode",
-    "number": 16,
-    "title": "¿Qué limita la COSECHA de palma en un BUEN SUELO?",
-    "rawTitle": "¿Qué limita la COSECHA de palma en un BUEN SUELO? | EP #016 Viviendo Entre Palmas",
-    "description": "¿Por qué una finca con buen suelo puede producir menos fruta de la esperada? ¿Qué conviene revisar antes de aumentar la dosis de fertilizante?\n\nEn este episodio de Viviendo Entre Palmas, conversamos sobre cómo conocer el suelo de tu finca te ayuda a tomar mejores decisiones de fertilización en palma aceitera. También hablamos de cómo se aprovechan en la palmicultura algunos recursos provenientes de la minería y qué papel pueden tener en la nutrición del cultivo.\n\n🌴 Cuéntanos en los comentarios qué revisas en tu suelo antes de decidir cuánto abono aplicar. Suscríbete a Palma Al Día para seguir las próximas conversaciones de Viviendo Entre Palmas.\n\n#ViviendoEntrePalmas #PalmaAlDía #PalmaAceitera #Palmicultura #Fertilización",
-    "thumbnail": "https://i.ytimg.com/vi/zIkkXfpOlew/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=zIkkXfpOlew",
-    "published": "2026-12-24T23:11:49+00:00",
-    "views": 47
+    "number": 17,
+    "title": "La palma es energía: el poder de la biomasa | Viviendo entre Palmas EP #017",
+    "rawTitle": "La palma es energía: el poder de la biomasa | Viviendo entre Palmas EP #017",
+    "description": "🌴 ¿Estamos aprovechando todo el potencial energético de la palma aceitera?\n\nEn este episodio de Viviendo entre Palmas, conversamos con el Ing. Javier Gutiérrez, de Efienergía, sobre la biomasa, el biochar y las oportunidades que ofrece la economía circular para transformar la palmicultura venezolana.\n\nDescubre cómo la palma puede generar energía, recuperar suelos y crear nuevas oportunidades de negocio.\n\n🔔 Suscríbete y sigamos creciendo juntos.",
+    "thumbnail": "https://i.ytimg.com/vi/u7C1g5YxTqw/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=u7C1g5YxTqw",
+    "published": "2026-12-26T23:10:07+00:00",
+    "views": 1
   },
   "top": [
     {
@@ -24,7 +24,7 @@
       "thumbnail": "https://i.ytimg.com/vi/kXXuxv9rHPE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=kXXuxv9rHPE",
       "published": "2026-09-10T23:00:06+00:00",
-      "views": 444
+      "views": 445
     },
     {
       "id": "avxJYA8T71g",
@@ -51,15 +51,26 @@
   ],
   "catalog": [
     {
+      "id": "u7C1g5YxTqw",
+      "kind": "episode",
+      "number": 17,
+      "title": "La palma es energía: el poder de la biomasa | Viviendo entre Palmas EP #017",
+      "description": "🌴 ¿Estamos aprovechando todo el potencial energético de la palma aceitera?\n\nEn este episodio de Viviendo entre Palmas, conversamos con el Ing. Javier Gutiérrez, de Efienergía, sobre la biomasa, el biochar y las oportunidades que ofrece la economía circular para transformar la palmicultura venezolana.\n\nDescubre cómo la palma puede generar energía, recuperar suelos y crear nuevas oportunidades de negocio.\n\n🔔 Suscríbete y sigamos creciendo juntos.",
+      "thumbnail": "https://i.ytimg.com/vi/u7C1g5YxTqw/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=u7C1g5YxTqw",
+      "published": "2026-12-26T23:10:07+00:00",
+      "views": 1
+    },
+    {
       "id": "zIkkXfpOlew",
       "kind": "episode",
       "number": 16,
       "title": "¿Qué limita la COSECHA de palma en un BUEN SUELO?",
       "description": "¿Por qué una finca con buen suelo puede producir menos fruta de la esperada? ¿Qué conviene revisar antes de aumentar la dosis de fertilizante?\n\nEn este episodio de Viviendo Entre Palmas, conversamos sobre cómo conocer el suelo de tu finca te ayuda a tomar mejores decisiones de fertilización en palma aceitera. También hablamos de cómo se aprovechan en la palmicultura algunos recursos provenientes de la minería y qué papel pueden tener en la nutrición del cultivo.\n\n🌴 Cuéntanos en los comentarios qué revisas en tu suelo antes de decidir cuánto abono aplicar. Suscríbete a Palma Al Día para seguir las próximas conversaciones de Viviendo Entre Palmas.\n\n#ViviendoEntrePalmas #PalmaAlDía #PalmaAceitera #Palmicultura #Fertilización",
-      "thumbnail": "https://i.ytimg.com/vi/zIkkXfpOlew/maxresdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/zIkkXfpOlew/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=zIkkXfpOlew",
       "published": "2026-12-24T23:11:49+00:00",
-      "views": 47
+      "views": 55
     },
     {
       "id": "fpS9jw6CNVQ",
@@ -191,7 +202,7 @@
       "thumbnail": "https://i.ytimg.com/vi/kXXuxv9rHPE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=kXXuxv9rHPE",
       "published": "2026-09-10T23:00:06+00:00",
-      "views": 444
+      "views": 445
     },
     {
       "id": "N0Tx9yvKHDU",
